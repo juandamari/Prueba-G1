@@ -1,6 +1,6 @@
 ﻿namespace Prueba_G1
 {
-    partial class Form4
+    partial class Vendedor2
     {
         /// <summary>
         /// Required designer variable.

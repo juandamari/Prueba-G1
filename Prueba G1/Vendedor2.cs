@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Prueba_G1
 {
-    public partial class Form3 : Form
+    public partial class Vendedor2 : Form
     {
-        public Form3()
+        public Vendedor2()
         {
             InitializeComponent();
         }

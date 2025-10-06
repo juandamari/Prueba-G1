@@ -50,7 +50,12 @@ namespace Prueba_G1
                 if (textBoxPassword.Text == "1234") // Cambia la contraseña si lo deseas
                 {
                     // Inicio de sesión exitoso
-                    DialogResult = DialogResult.OK;
+                    this.Hide();
+                    using (Vendendor1 form2 = new Vendendor1())
+                    {
+                        form2.ShowDialog();
+                    }
+                    this.Show();
                 }
                 else
                 {
@@ -60,11 +65,21 @@ namespace Prueba_G1
             else
             {
                 // Inicio de sesión exitoso para otros usuarios
-                DialogResult = DialogResult.OK;
+                this.Hide();
+                using (Form2 form2 = new Form2())
+                {
+                    form2.ShowDialog();
+                }
+                this.Show();
             }
         }
 
         private void labelPassword_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void comboBoxUsuarios_SelectedIndexChanged_1(object sender, EventArgs e)
         {
 
         }

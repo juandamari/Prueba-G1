@@ -1,0 +1,5 @@
+﻿Compilación iniciada a las 6:43 p. m....
+1>------ Operación Compilar iniciada: Proyecto: Prueba G1, configuración: Debug Any CPU ------
+1>  Prueba G1 -> C:\Users\ESTUDIANTE\source\repos\Prueba G1\Prueba G1\bin\Debug\Prueba G1.exe
+========== Compilación: 1 correcto, 0 erróneo, 0 actualizado, 0 omitido ==========
+========== Compilar completado a las 6:43 p. m. y tardó 00,400 segundos ==========
